@@ -55,7 +55,7 @@ export default function LandingPage() {
             { text: "Call Now: 07960 560297", href: "tel:07960560297" }
           ]}
           buttonAnimation="slide-up"
-          background={{ variant: "floatingGradient" }}
+          background={{ variant: "radial-gradient" }}
           testimonials={[
             {
               name: "Sarah Johnson",              handle: "@sarah_j",              testimonial: "Lea has done an amazing job on our hallway. We are so pleased with the result. Highly professional and punctual.",              rating: 5,
