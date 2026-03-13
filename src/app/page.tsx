@@ -21,7 +21,7 @@ export default function LandingPage() {
       borderRadius="pill"
       contentWidth="small"
       sizing="largeSmall"
-      background="floatingGradient"
+      background="circleGradient"
       cardStyle="layered-gradient"
       primaryButtonStyle="diagonal-gradient"
       secondaryButtonStyle="solid"
@@ -59,15 +59,15 @@ export default function LandingPage() {
           testimonials={[
             {
               name: "Sarah Johnson",              handle: "@sarah_j",              testimonial: "Lea has done an amazing job on our hallway. We are so pleased with the result. Highly professional and punctual.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-lawyer-portrait_23-2151202435.jpg?_wi=1",              imageAlt: "Professional portrait headshot"
+              imageSrc: "http://img.b2bpic.net/free-photo/front-view-lawyer-portrait_23-2151202435.jpg",              imageAlt: "Professional portrait headshot"
             },
             {
               name: "Michael Chen",              handle: "@michael_chen",              testimonial: "From quote to completion everything was first class. The attention to detail is exceptional. Would recommend to anyone.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg?_wi=1",              imageAlt: "Professional portrait headshot"
+              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg",              imageAlt: "Professional portrait headshot"
             },
             {
               name: "Emma Williams",              handle: "@emma_w",              testimonial: "Best bathroom tiling I've seen. Lea's professionalism and craftsmanship exceeded all expectations. 5 stars!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg?_wi=1",              imageAlt: "Professional portrait headshot"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg",              imageAlt: "Professional portrait headshot"
             }
           ]}
           imageSrc="http://img.b2bpic.net/free-photo/tidy-bathroom-with-shiny-tiles_1203-1501.jpg"
@@ -172,13 +172,13 @@ export default function LandingPage() {
           useInvertedBackground={true}
           testimonials={[
             {
-              id: "testimonial-1",              name: "Sarah Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/front-view-lawyer-portrait_23-2151202435.jpg?_wi=2",              imageAlt: "Sarah Johnson"
+              id: "testimonial-1",              name: "Sarah Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/front-view-lawyer-portrait_23-2151202435.jpg",              imageAlt: "Sarah Johnson"
             },
             {
-              id: "testimonial-2",              name: "Michael Chen",              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg?_wi=2",              imageAlt: "Michael Chen"
+              id: "testimonial-2",              name: "Michael Chen",              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg",              imageAlt: "Michael Chen"
             },
             {
-              id: "testimonial-3",              name: "Emma Williams",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg?_wi=2",              imageAlt: "Emma Williams"
+              id: "testimonial-3",              name: "Emma Williams",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-businessman-conference-room-thinking-about-future_482257-25787.jpg",              imageAlt: "Emma Williams"
             },
             {
               id: "testimonial-4",              name: "David Thompson",              imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-holding-shopping-bags-cup-coffee_23-2148728596.jpg",              imageAlt: "David Thompson"
